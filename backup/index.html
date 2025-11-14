@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Encore - Waitlist</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="background-grid"></div>
+    
+    <div class="container">
+        <!-- Header -->
+        <h1 class="title">Encore</h1>
+        
+        <!-- Email Input Section -->
+        <div class="email-section">
+            <form id="waitlist-form" class="email-form">
+                <input 
+                    type="email" 
+                    id="email-input" 
+                    class="email-input" 
+                    placeholder="Enter your Email" 
+                    required
+                >
+                <button type="submit" class="submit-button" aria-label="Submit">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M5 12H19M19 12L12 5M19 12L12 19" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                    </svg>
+                </button>
+            </form>
+        </div>
+        
+        <!-- Subtitle -->
+        <p class="subtitle">Where Music is – Encore is</p>
+        
+        <!-- Countdown Timer -->
+        <div class="countdown-section">
+            <div class="countdown-timer" id="countdown-timer">
+                <span class="timer-number" id="days">150</span>
+                <span class="timer-separator">:</span>
+                <span class="timer-number" id="hours">44</span>
+                <span class="timer-separator">:</span>
+                <span class="timer-number" id="minutes">31</span>
+            </div>
+            <p class="countdown-text">For every sign-up, the countdown will drop 1 minute</p>
+        </div>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>
+
